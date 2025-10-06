@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Muskan Soni — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Portfolio of Muskan Soni — Python | Django | Web Development | Data Analytics" />
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+
+<body>
+    <div class="wrap">
+        <!-- SIDEBAR -->
+        <aside class="sidebar reveal" id="sidebar">
+            <div class="profile-head">
+                <div class="photo">
+                    <img src="profile.jpg" alt="Muskan Soni" onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop'">
+                </div>
+                <div>
+                    <div class="name">Muskan Soni</div>
+                    <div class="tag">Full-Stack Dev • Data Enthusiast</div>
+                </div>
+            </div>
+
+            <div class="bio">
+                B.Tech (IT) | Python & Django | Web & Data Analytics. Passion for building simple, performant web apps and dashboards.
+            </div>
+
+            <div class="contact">
+                <div class="pill"><strong>📍</strong> Raniganj Bazar, Ballia, UP</div>
+                <div class="pill"><strong>☎</strong> +91 81820 40718</div>
+                <div class="pill"><strong>✉</strong> kumarimuskan8182@gmail.com</div>
+            </div>
+
+            <div class="socials">
+                <a class="icon-btn" href="https://github.com/Muskansoni8182" target="_blank">GH</a>
+                <a class="icon-btn" href="https://linkedin.com/in/muskan-soni-97400b22b" target="_blank">IN</a>
+                <a class="icon-btn" href="#" onclick="downloadCV()">CV</a>
+            </div>
+
+            <div class="skills-section">
+                <h3>Tech Skills</h3>
+                <div class="skills">
+                    <span class="skill">Python</span><span class="skill">Django</span>
+                    <span class="skill">React</span><span class="skill">HTML/CSS/JS</span>
+                    <span class="skill">SQL / MySQL</span><span class="skill">MongoDB</span>
+                    <span class="skill">Power BI / Tableau</span>
+                </div>
+            </div>
+
+            <div class="edu-section">
+                <h3>Education</h3>
+                <div class="small-muted">B.Tech (IT) — Shri Ramswaroop Memorial College (2020–2023)</div>
+                <div class="small-muted">Diploma — Govt Girls Polytechnic, Ballia (2017–2020)</div>
+            </div>
+            <div class="neon"></div>
+        </aside>
+
+        <!-- MAIN -->
+        <main>
+            <header class="reveal" id="headline">
+                <div class="headline">
+                    <div class="title">Hi, I'm Muskan —
+                        <span id="typedRole">Building modern web apps</span><span class="typed" id="cursor"></span>
+                    </div>
+                    <div class="subtitle">Python • Django • Web • Data Visualization</div>
+                </div>
+
+                <div class="cta">
+                    <button class="btn" onclick="scrollToContact()">Hire / Contact</button>
+                    <a class="btn" href="mailto:kumarimuskan8182@gmail.com">Email</a>
+                </div>
+            </header>
+
+            <section class="grid">
+                <div class="card reveal">
+                    <h3>About</h3>
+                    <p class="small">I am a Full-Stack developer with experience in Python, Django, and front-end tech. I love turning ideas into working, accessible web apps.</p>
+                </div>
+
+                <div class="card reveal">
+                    <h3>Internships</h3>
+                    <p class="small"><strong>CodeSquadz (Sept 2024)</strong> — Python Full-Stack Intern, built web apps using Django.</p>
+                    <p class="small"><strong>CETPA & PNS Automation</strong> — Python Programming & Automation Training.</p>
+                </div>
+            </section>
+
+            <section class="reveal">
+                <h3>Projects</h3>
+                <div class="projects">
+                    <div class="project">
+                        <div class="meta"><strong>Mini Blogs</strong><span class="lang">Python • Django</span></div>
+                        <p>Blog platform with admin and author roles, CRUD posts.</p>
+                    </div>
+                    <div class="project">
+                        <div class="meta"><strong>Weather Forecast API</strong><span class="lang">Python • Tkinter</span></div>
+                        <p>Weather app fetching live data for user locations.</p>
+                    </div>
+                    <div class="project">
+                        <div class="meta"><strong>Telemedicine</strong><span class="lang">Python • Django</span></div>
+                        <p>Remote doctor consultation and medicine viewer.</p>
+                    </div>
+                    <div class="project">
+                        <div class="meta"><strong>Portfolio Website</strong><span class="lang">HTML • CSS • JS</span></div>
+                        <p>Responsive animated portfolio built from scratch.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-grid reveal">
+                <div class="card">
+                    <h3>Achievements</h3>
+                    <p class="small">Published research on Image Recognition (Deep Learning, 2023). Coordinated “Abhivyakti” Fest (2022).</p>
+                </div>
+
+                <div class="card">
+                    <h3>Contact / Hire</h3>
+                    <form id="contact-form" onsubmit="handleContact(event)">
+                        <input type="text" id="name" placeholder="Your name" required>
+                        <input type="email" id="email" placeholder="Your email" required>
+                        <textarea id="message" placeholder="Short message" rows="4" required></textarea>
+                        <div class="send"><button class="btn" type="submit">Send</button></div>
+                        <div class="small-muted">Or email me directly:
+                            <a class="link" href="mailto:kumarimuskan8182@gmail.com">kumarimuskan8182@gmail.com</a>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <footer class="reveal">
+                <div class="small-muted">© <span id="year"></span> Muskan Soni — Built with ❤️</div>
+                <div class="small-muted">Responsive • Modern • Animated</div>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
